@@ -1,26 +1,79 @@
-body
-{
+body {
   margin: 0;
   padding: 0;
   overflow-x: hidden;
   background-color: steelblue;
 }
 
-.app
-{
-  width: 40%;
+.app {
+  width: 90%;
+  max-width: 500px;
   height: auto;
-  margin: auto;
+  margin: 8% auto 5%;
   background-color: navy;
   color: white;
-  margin-top: 8%;
-  padding: 25px;
+  padding: 20px;
   border: 3px white solid;
-  font-size: 25px;
+  font-size: 18px;
+  border-radius: 10px;
+  box-sizing: border-box;
 }
 
-#form p
-{
+#form p {
   text-align: center;
-  font-size: 28px;
+  font-size: 22px;
+  margin: 0 0 20px 0;
+}
+
+/* Small Tablet / Large Phone (420px and up) */
+@media screen and (min-width: 420px) {
+  .app {
+    width: 85%;
+    max-width: 550px;
+    padding: 25px;
+    font-size: 20px;
+    margin-top: 7%;
+  }
+  
+  #form p {
+    font-size: 24px;
+  }
+}
+
+/* Tablet (768px and up) */
+@media screen and (min-width: 768px) {
+  .app {
+    width: 70%;
+    max-width: 600px;
+    padding: 30px;
+    font-size: 22px;
+    margin-top: 6%;
+  }
+  
+  #form p {
+    font-size: 26px;
+  }
+}
+
+/* Desktop (1024px and up) */
+@media screen and (min-width: 1024px) {
+  .app {
+    width: 40%;
+    max-width: 700px;
+    padding: 35px;
+    font-size: 25px;
+    margin-top: 8%;
+  }
+  
+  #form p {
+    font-size: 28px;
+  }
+}
+
+/* Large Desktop (1440px and up) */
+@media screen and (min-width: 1440px) {
+  .app {
+    max-width: 800px;
+    padding: 40px;
+  }
 }
